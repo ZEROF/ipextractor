@@ -82,11 +82,8 @@ Project supported by:
 
 | MEVSPACE | LUGoNS |
 |:---:|:---:|
-<<<<<<< HEAD
 | [![MEVSPACE — Supporting IPEX DBL](docs/images/sponsors/mevspace.jpeg)](https://mevspace.com) | [![LUGoNS — Linux User Group of Novi Sad](docs/images/sponsors/lugons.jpeg)](LUGONS_WEBSITE_URL) |
-=======
-| [![MEVSPACE — Supporting IPEX DBL](docs/images/sponsors/mevspace.png)](https://mevspace.com) | [![LUGoNS — Linux User Group of Novi Sad](docs/images/sponsors/lugons.png)](https://lugons.org) |
->>>>>>> 92dbee2 (Fix README and image source)
+
 
 
 
