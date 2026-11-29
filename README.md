@@ -76,17 +76,13 @@ Instruction for [OpenWRT](https://github.com/ZEROF/ipextractor/blob/main/firewal
 
 Project supported by:
 
-https://glesys.com
+| Glesys | NeoCloud.rs | Stormy Cloud |
+|:---:|:---:|:---:|
+| [![Glesys — Supporting IPEX DBL](docs/images/sponsors/glesys.png)](https://glesys.com) | [![NeoCloud.rs — Supporting IPEX DBL](docs/images/sponsors/neocloud.png)](https://www.neocloud.rs) | [![Stormy Cloud — Supporting IPEX DBL](docs/images/sponsors/stormycloud.png)](https://www.stormycloud.org) |
 
- <img width="300" alt="Lockup Black" src="https://github.com/user-attachments/assets/80c895e1-7a7e-4f7d-8618-50e585d440f3" />
-
-https://www.neocloud.rs
-
-![image](https://github.com/user-attachments/assets/3248351d-76b2-4075-b1c9-9171b8a10951)
-
-https://www.stormycloud.org
-
-<img width="300" height="112" alt="stormycloud" src="https://github.com/user-attachments/assets/23dda095-d750-49a6-bcce-6c125f6e63da" />
+| MEVSPACE | LUGoNS |
+|:---:|:---:|
+| [![MEVSPACE — Supporting IPEX DBL](docs/images/sponsors/mevspace.png)](https://mevspace.com) | [![LUGoNS — Linux User Group of Novi Sad](docs/images/sponsors/lugons.png)](LUGONS_WEBSITE_URL) |
 
 
 
