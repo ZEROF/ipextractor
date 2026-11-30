@@ -79,17 +79,11 @@ Project supported by:
 
 | Glesys | NeoCloud.rs | Stormy Cloud |
 |:---:|:---:|:---:|
-| [![Glesys — Supporting IPEX DBL](docs/images/sponsors/glesys.png)](https://glesys.com) | [![NeoCloud.rs — Supporting IPEX DBL](docs/images/sponsors/neocloud.png)](https://www.neocloud.rs) | [![Stormy Cloud — Supporting IPEX DBL](docs/images/sponsors/stormycloud.png)](https://www.stormycloud.org) |
+| [![Glesys — Supporting IPEX DBL](docs/images/sponsors/glesys.jpeg)](https://glesys.com) | [![NeoCloud.rs — Supporting IPEX DBL](docs/images/sponsors/neocloud.jpeg)](https://www.neocloud.rs) | [![Stormy Cloud — Supporting IPEX DBL](docs/images/sponsors/stormycloud.jpeg)](https://www.stormycloud.org) |
 
 | MEVSPACE | LUGoNS |
 |:---:|:---:|
-<<<<<<< HEAD
 | [![MEVSPACE — Supporting IPEX DBL](docs/images/sponsors/mevspace.jpeg)](https://mevspace.com) | [![LUGoNS — Linux User Group of Novi Sad](docs/images/sponsors/lugons.jpeg)](https://lugons.org) |
-
-=======
-| [![MEVSPACE — Supporting IPEX DBL](docs/images/sponsors/mevspace.png)](https://mevspace.com) | [![LUGoNS — Linux User Group of Novi Sad](docs/images/sponsors/lugons.png)](LUGONS_WEBSITE_URL) |
->>>>>>> aa7c041 (Update README and add Lugons default logo)
-
 
 
 ### Repo layout
