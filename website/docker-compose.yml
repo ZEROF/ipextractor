@@ -1,6 +1,6 @@
 services:
   ipexweb:
-    image: python:3.14.10-slim-trixie 
+    image: python:3.15.2-slim-trixie 
     restart: always
     volumes:
       - ../website:/ipexweb
