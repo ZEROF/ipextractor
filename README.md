@@ -46,6 +46,11 @@ Instruction for [OpenWRT](https://github.com/ZEROF/ipextractor/blob/main/firewal
 8. BlocklistDE
 9. ProjectHoneypot
 10. Spamhaus
+11. Shodanhunters
+
+Shodanhunters is the [shodanhunter](https://forgejo.lugons.org/ZEROF/shodanhunter) feed: hosts caught
+while scanning for exposed services with AI/automated pentest tooling. Those hosts are not
+legitimate crawlers, so they are blocked like any other scanner.
 
 #### ipexdbl_simple.txt extracted from:
 
@@ -65,7 +70,6 @@ Instruction for [OpenWRT](https://github.com/ZEROF/ipextractor/blob/main/firewal
 - [x] GitHub Actions: block run if errors are detected
 - [x] Merge updated list(s) after running GitHub Actions
 - [x] Python: don't stop updating list(s) if source is sending error 400
-- [0] IPEX is inbound traffic dynamic block list, but outbound DBL can exist as well (PoC and more information are needed)
 - [x] Integration of IPEX Hunters honeypots (for now only endlessh backend used)
 - [x] Integrate web honeypotting to IPEX Hunters
 - [x] Add local version for Fortigate settings
@@ -113,5 +117,5 @@ Project supported by:
     ├── docker-compose.yml
     ├── images
     │   └── ipextractor.png
-    └── index.htm
+    └── index.html
 ```

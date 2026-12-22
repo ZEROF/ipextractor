@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.2] 22-12-2026
+
+### Added
+- Shodanhunters source: hosts caught running AI/automated pentest tooling
+
+### Removed
+
+### Fixed
+- Lists are no longer overwritten with an empty or collapsed list when sources fail:
+  the update run now stops and keeps the previous lists
+
+### Changed
+- Shodanhunters feed is fetched with a dedicated bot user-agent (the host challenges browser agents)
+
 ## [1.2.1] 06-12-2026
 
 ### Added
