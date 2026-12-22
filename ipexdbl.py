@@ -38,7 +38,7 @@ SOURCES = [
     ("https://ipex.root.rodeo/projecthoneypot.txt", BROWSER_UA),
     ("https://ipex.root.rodeo/ipexhunters.txt", BROWSER_UA),
     ("https://ipex.root.rodeo/fortigatehoneypot.txt", BROWSER_UA),
-    # Shodanhunters: hosts caught running AI/bot pentest tooling.
+    # Shodanhunter: hosts caught running AI/bot pentest tooling.
     (
         "https://forgejo.lugons.org/ZEROF/shodanhunter/raw/branch/main/data/shodan-ips.txt",
         SELF_UA,

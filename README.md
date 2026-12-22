@@ -46,9 +46,9 @@ Instruction for [OpenWRT](https://github.com/ZEROF/ipextractor/blob/main/firewal
 8. BlocklistDE
 9. ProjectHoneypot
 10. Spamhaus
-11. Shodanhunters
+11. Shodanhunter
 
-Shodanhunters is the [shodanhunter](https://forgejo.lugons.org/ZEROF/shodanhunter) feed: hosts caught
+Shodanhunter is the [shodanhunter](https://forgejo.lugons.org/ZEROF/shodanhunter) feed: hosts caught
 while scanning for exposed services with AI/automated pentest tooling. Those hosts are not
 legitimate crawlers, so they are blocked like any other scanner.
 

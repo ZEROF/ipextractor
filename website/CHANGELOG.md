@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.2.2] 22-12-2026
 
 ### Added
-- Shodanhunters source: hosts caught running AI/automated pentest tooling
+- Shodanhunter source: hosts caught running AI/automated pentest tooling
 
 ### Removed
 
@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   the update run now stops and keeps the previous lists
 
 ### Changed
-- Shodanhunters feed is fetched with a dedicated bot user-agent (the host challenges browser agents)
+- Shodanhunter feed is fetched with a dedicated bot user-agent (the host challenges browser agents)
 - Update python image version to 3.15.3
 
 ## [1.2.1] 06-12-2026
