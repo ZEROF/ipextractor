@@ -6,6 +6,11 @@ on:
     - cron: '17 */4 * * *'
 
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'Commit the lists even if they shrank by more than 50%'
+        type: boolean
+        default: false
 
 concurrency:
   group: update-ip-lists
@@ -14,6 +19,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      # Passed to the scrapers as --force when the workflow is dispatched with force=true
+      FORCE_FLAG: ${{ (inputs.force && '--force') || '' }}
 
     permissions:
       contents: write
@@ -24,13 +32,65 @@ jobs:
 
       - name: Update single URL list
         run: |
-          python3 ipexdbl_simple.py
+          python3 ipexdbl_simple.py $FORCE_FLAG
           echo "ipexdbl_simple finished"
 
       - name: Update multiple URL list
         run: |
-          python3 ipexdbl.py
+          python3 ipexdbl.py $FORCE_FLAG
           echo "ipexdbl finished"
+
+      # The scrapers already refuse to write empty or collapsed lists; this is the
+      # last line of defence before anything reaches the firewall users.
+      - name: Validate lists before commit
+        run: |
+          set -uo pipefail
+
+          check() {
+            file="$1"
+            floor="$2"
+            status=0
+
+            if [ ! -s "$file" ]; then
+              echo "::error::$file is empty"
+              status=1
+            fi
+
+            lines=$(wc -l < "$file" 2>/dev/null || echo 0)
+            if [ "$lines" -lt "$floor" ]; then
+              echo "::error::$file has only $lines lines, expected at least $floor"
+              status=1
+            fi
+
+            if ! awk -F'[./]' '
+              { if (NF < 4 || NF > 5) { print "::error::" FILENAME ":" FNR ": malformed line " $0; exit 1 }
+                for (i = 1; i <= 4; i++)
+                  if ($i !~ /^[0-9]+$/ || $i + 0 > 255) { print "::error::" FILENAME ":" FNR ": bad octet " $0; exit 1 }
+                if (NF == 5 && $5 != "24") { print "::error::" FILENAME ":" FNR ": only /24 prefixes are accepted " $0; exit 1 } }
+            ' "$file"; then
+              status=1
+            fi
+
+            if ! sort -c "$file"; then
+              echo "::error::$file is not sorted"
+              status=1
+            fi
+
+            if [ -n "$(uniq -d "$file")" ]; then
+              echo "::error::$file contains duplicate entries"
+              status=1
+            fi
+
+            if [ "$status" -eq 0 ]; then
+              echo "$file OK ($lines lines)"
+            fi
+            return "$status"
+          }
+
+          rc=0
+          check ipexdbl.txt 20000 || rc=1
+          check ipexdbl_simple.txt 1000 || rc=1
+          exit "$rc"
 
       - name: Upload IP lists backup
         if: always()
@@ -41,7 +101,7 @@ jobs:
             ipexdbl_simple.txt
             ipexdbl.txt
           retention-days: 3
-          if-no-files-found: warn
+          if-no-files-found: error
 
       - name: Commit updated lists
         uses: stefanzweifel/git-auto-commit-action@v7

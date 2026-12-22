@@ -1,0 +1,30 @@
+# --- AI / agent tooling (must never be published, see AGENTS.md) ---
+AGENTS.md
+AGENTS.local.md
+CLAUDE.md
+.cursor/
+.cursorrules
+.aider*
+.codex/
+.mcp.json
+.opencode/
+.claude/
+.ai/
+agent-notes*.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- Generated scratch output while testing scrapers ---
+# (the real lists ARE tracked; only stray copies are ignored)
+*.txt.tmp
+*.txt.bak
+projecthoneypot.txt
+
+# --- OS / editor noise ---
+.DS_Store
+*.swp
