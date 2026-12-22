@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Shodanhunters feed is fetched with a dedicated bot user-agent (the host challenges browser agents)
+- Update python image version to 3.15.3
 
 ## [1.2.1] 06-12-2026
 
