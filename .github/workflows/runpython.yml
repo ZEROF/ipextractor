@@ -30,6 +30,13 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
 
+      # Catch syntax/argparse regressions before anything is downloaded.
+      - name: Smoke test scrapers
+        run: |
+          python3 -m py_compile ipexdbl.py ipexdbl_simple.py
+          python3 ipexdbl.py --help > /dev/null
+          python3 ipexdbl_simple.py --help > /dev/null
+
       - name: Update single URL list
         run: |
           python3 ipexdbl_simple.py $FORCE_FLAG

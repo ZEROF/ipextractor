@@ -99,7 +99,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--force",
         action="store_true",
-        help=f"write the list even if it shrinks by more than {MIN_KEEP_RATIO:.0%}",
+        help=f"write the list even if it shrinks by more than {int(MIN_KEEP_RATIO * 100)} percent",
     )
     args = parser.parse_args()
     sys.exit(save_ips(URL, FILENAME, force=args.force))
